@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="registro.html">Registro</a>
+  </nav>
+
+  <h1>Contacto</h1>
+  <p>¿Tienes dudas? Escríbeme.</p>
+
+  <form onsubmit="alert('Mensaje enviado. ¡Gracias!'); return false;">
+    <label for="nombre">Nombre</label>
+    <input type="text" id="nombre" required>
+
+    <label for="correo">Correo</label>
+    <input type="email" id="correo" required>
+
+    <label for="mensaje">Mensaje</label>
+    <textarea id="mensaje" rows="4" required></textarea>
+
+    <br><br>
+    <button type="submit">Enviar</button>
+  </form>
+</body>
+</html>
